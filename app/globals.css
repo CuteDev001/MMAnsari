@@ -140,6 +140,7 @@ details[open]::details-content { height: auto; }
 .contact-list div { padding-block: 0.875rem; border-top: 1px solid var(--rule); }
 .map { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem; width: 100%; height: 17rem; margin-top: 1rem; padding: 1rem; border: 0; background: #f3f4f7; color: var(--ink-soft); text-align: center; }
 iframe.map { padding: 0; }
+.map-note { margin-top: 0.75rem; color: var(--ink-soft); }
 .form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; align-content: start; padding: clamp(1.25rem, 3vw, 2.25rem); background: #f3f4f7; }
 .form h3, .field-wide, .form-status { grid-column: 1 / -1; }
 .field { display: flex; flex-direction: column; gap: 0.4rem; }

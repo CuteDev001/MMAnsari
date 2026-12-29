@@ -23,10 +23,10 @@ export const firm: Firm = {
   /** Year of establishment, e.g. "2021". */
   established: "2026",
   /** Full professional address registered with ICAI. */
-  address: "Khata No. 177, Khesera No. 303, Ward No. 05, Shekhpur, Muzaffarpur, Bihar 842002",
+  address: "Bashir Market, Akharghat Road, Zero Mile, opposite Aditya Vision, Muzaffarpur, Bihar 842002",
   city: "Muzaffarpur",
   /** With country code, e.g. "+91 98765 43210". */
-  phone: "+91 89359 83122",
+  phone: "+91 621 4407885",
   /** With country code. May be the same as phone. */
   whatsapp: "+91 89359 83122",
   /** Official firm email shown on the page. */
@@ -45,10 +45,11 @@ export const firm: Firm = {
 export const caIndiaLogo: { src: string; width: number; height: number } | null = null;
 
 /**
- * What the office map searches for. Google cannot find the plot-number address,
- * so this shows the PIN code area. Replace it with the office's exact
- * "latitude,longitude" from Google Maps for a precise pin.
+ * What the office map searches for. Google has no single result for Bashir Market,
+ * so the pin marks the landmark opposite. For a pin on the office itself, use its
+ * "latitude,longitude" from Google Maps and set mapNote to "".
  */
-export const mapQuery = "Muzaffarpur, Bihar 842002";
+export const mapQuery = "Aditya Vision, Akharghat Road, Zero Mile, Muzaffarpur";
+export const mapNote = "The pin marks Aditya Vision. The office is opposite, in Bashir Market.";
 
 export const siteUrl = "https://cammassociates.in";

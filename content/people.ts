@@ -20,7 +20,7 @@ export const people: Person[] = [
   {
     name: "Altamash Mahfuz",
     role: "Executive Accountant and Audit Manager",
-    details: [{ label: "Area of experience", value: "GST and taxation" }],
+    details: [{ label: "Area of experience", value: "Accounting, audit, GST and taxation" }],
     email: "altamash.m@cammassociates.in",
     photo: { src: "/people/altamash-mahfuz.jpg", width: 800, height: 1000 },
   },

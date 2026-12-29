@@ -1,4 +1,4 @@
-import { firm, mapQuery } from "@/content/firm";
+import { firm, mapNote, mapQuery } from "@/content/firm";
 import { digits, show } from "@/lib/firm";
 import { EnquiryForm } from "./EnquiryForm";
 import { OfficeMap } from "./OfficeMap";
@@ -25,7 +25,7 @@ export function Contact() {
               <dd>{firm.email ? <a href={`mailto:${firm.email}`}>{firm.email}</a> : show("email")}</dd>
             </div>
           </dl>
-          <OfficeMap query={mapQuery} />
+          <OfficeMap query={mapQuery} note={mapNote} />
         </div>
         <EnquiryForm />
       </div>
