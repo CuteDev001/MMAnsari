@@ -9,7 +9,7 @@ export type Person = {
 export const people: Person[] = [
   {
     name: "CA M M Ansari",
-    role: "Chartered Accountant (ACA), Founder and Proprietor",
+    role: "Chartered Accountant (FCA), Founder and Proprietor",
     details: [
       { label: "ICAI membership no.", value: "455875" },
       { label: "Year of qualification", value: "2020" },

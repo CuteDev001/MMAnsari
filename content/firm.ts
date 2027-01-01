@@ -34,7 +34,7 @@ export const firm: Firm = {
   /** e.g. "Monday to Saturday, 10 am to 6 pm". */
   hours: "Monday to Saturday, 10 am to 6 pm",
   /** Date the content was last reviewed, e.g. "5 January 2027". */
-  lastUpdated: "30 December 2026",
+  lastUpdated: "2 January 2027",
 };
 
 /**
