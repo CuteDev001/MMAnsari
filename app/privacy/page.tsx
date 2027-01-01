@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
 import { show } from "@/lib/firm";
+import { sharedOpenGraph } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Privacy" };
+export const metadata: Metadata = {
+  title: "Privacy",
+  description: `How ${show("name")} uses and protects the details you send through this website, and the choices you have.`,
+  alternates: { canonical: "/privacy" },
+  openGraph: { ...sharedOpenGraph, url: "/privacy" },
+};
 
 export default function Privacy() {
   return (

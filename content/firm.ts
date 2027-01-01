@@ -15,6 +15,21 @@ export type Firm = {
   lastUpdated: string | null;
 };
 
+/** The office address in parts. Search engines read the parts; visitors see them joined. */
+export const office = {
+  street: "Bashir Market, Akharghat Road, Zero Mile, opposite Aditya Vision",
+  city: "Muzaffarpur",
+  state: "Bihar",
+  postalCode: "842002",
+};
+
+/** The same hours as `firm.hours` below, in the form search engines read. Change both together. */
+export const openingHours = {
+  days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  opens: "10:00",
+  closes: "18:00",
+};
+
 export const firm: Firm = {
   /** Exact name registered with ICAI, without the words "Chartered Accountants". */
   name: "M M Ansari & Associates",
@@ -23,8 +38,8 @@ export const firm: Firm = {
   /** Year of establishment, e.g. "2021". */
   established: "2026",
   /** Full professional address registered with ICAI. */
-  address: "Bashir Market, Akharghat Road, Zero Mile, opposite Aditya Vision, Muzaffarpur, Bihar 842002",
-  city: "Muzaffarpur",
+  address: `${office.street}, ${office.city}, ${office.state} ${office.postalCode}`,
+  city: office.city,
   /** With country code, e.g. "+91 98765 43210". */
   phone: "+91 621 4407885",
   /** With country code. May be the same as phone. */
@@ -52,4 +67,5 @@ export const caIndiaLogo: { src: string; width: number; height: number } | null 
 export const mapQuery = "Aditya Vision, Akharghat Road, Zero Mile, Muzaffarpur";
 export const mapNote = "The pin marks Aditya Vision. The office is opposite, in Bashir Market.";
 
-export const siteUrl = "https://cammassociates.in";
+/** The address visitors end up on. cammassociates.in redirects here. */
+export const siteUrl = "https://www.cammassociates.in";

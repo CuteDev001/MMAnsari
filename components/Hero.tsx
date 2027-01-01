@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { office } from "@/content/firm";
 import { show } from "@/lib/firm";
 
 /** Ledger sheets: vertical sides, slanted lower edge, faint ruled lines. */
@@ -62,7 +63,7 @@ export function Hero() {
           <span>Chartered Accountants</span>
         </h1>
         <div className="hero-foot">
-          <p>Accounting, GST, income tax and company law compliance in {show("city")}.</p>
+          <p>Accounting, GST, income tax and company law compliance in {show("city")}, {office.state}.</p>
           <div className="actions">
             <Link className="button" href="/#services">Our services</Link>
             <Link className="button button-quiet" href="/#contact">Contact us</Link>

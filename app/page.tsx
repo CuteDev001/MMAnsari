@@ -1,25 +1,15 @@
-import { firm, siteUrl } from "@/content/firm";
+import type { Metadata } from "next";
 import { isComplete } from "@/lib/firm";
+import { firmSchema, sharedOpenGraph } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { ServiceBars } from "@/components/ServiceBars";
 import { DueDates } from "@/components/DueDates";
 import { People } from "@/components/People";
 import { Contact } from "@/components/Contact";
 
-const schema = {
-  "@context": "https://schema.org",
-  "@type": "AccountingService",
-  name: firm.name,
-  url: siteUrl,
-  telephone: firm.phone,
-  email: firm.email,
-  foundingDate: firm.established,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: firm.address,
-    addressLocality: firm.city,
-    addressCountry: "IN",
-  },
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  openGraph: { ...sharedOpenGraph, url: "/" },
 };
 
 export default function Home() {
@@ -28,7 +18,7 @@ export default function Home() {
       {isComplete && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(firmSchema()).replace(/</g, "\\u003c") }}
         />
       )}
       <Hero />

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
-import { siteUrl } from "@/content/firm";
+import { firm, siteUrl } from "@/content/firm";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ["", "/privacy", "/disclaimer"].map((path) => ({ url: siteUrl + path }));
+  const lastModified = firm.lastUpdated ? new Date(`${firm.lastUpdated} UTC`) : undefined;
+  return ["/", "/privacy", "/disclaimer"].map((path) => ({ url: siteUrl + path, lastModified }));
 }

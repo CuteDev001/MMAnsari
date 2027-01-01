@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
 import { show } from "@/lib/firm";
+import { sharedOpenGraph } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Disclaimer" };
+export const metadata: Metadata = {
+  title: "Disclaimer",
+  description: `The terms on which ${show("name")} provides the general information and due dates on this website.`,
+  alternates: { canonical: "/disclaimer" },
+  openGraph: { ...sharedOpenGraph, url: "/disclaimer" },
+};
 
 export default function Disclaimer() {
   return (
